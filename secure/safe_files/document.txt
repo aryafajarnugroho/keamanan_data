@@ -1,0 +1,4 @@
+Ini adalah dokumen yang aman.
+Hanya file di folder ini yang bisa diakses.
+
+Isi file ini menunjukkan bahwa security controls berfungsi dengan baik.
